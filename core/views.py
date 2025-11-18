@@ -5,7 +5,7 @@ from rest_framework import status
 from rest_framework import permissions
 from .models import Ticket
 from .serializers import TodoSerializer
-
+    
 class TodoListApiView(APIView):
     permission_classes=[permissions.IsAuthenticated]
 
